@@ -1,0 +1,7 @@
+name = "ellian06-settings"
+main = "src/index.js"
+compatibility_date = "2026-11-28"
+
+[[kv_namespaces]]
+binding = "SETTINGS"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"

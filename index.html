@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- PLACEHOLDER: replace the description with your own short bio. -->
+  <meta name="description" content="Ellian06 — personal profile.">
+  <meta name="color-scheme" content="dark">
+  <title>Ellian06</title>
+  <link rel="stylesheet" href="styles.css?v=6">
+  <script src="script.js?v=6" defer></script>
+</head>
+<body>
+  <div class="boot" data-boot role="presentation" aria-hidden="true">
+    <div class="boot-window">
+      <div class="boot-bar"><span class="boot-dot"></span><span class="boot-dot"></span><span class="boot-dot"></span><span class="boot-title">bash</span></div>
+      <div class="boot-body"><span class="boot-prompt">ellian@profile:~$</span> <span data-boot-cmd></span><span class="boot-cursor"></span></div>
+      <div class="boot-hint">click to run</div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Wallpaper layer. Its colours are sampled by script.js to build the palette. -->
+  <div class="wallpaper" aria-hidden="true"></div>
+  <div class="wallpaper-veil" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#about" aria-label="Back to the About section"><span data-profile-initials>Ellian06</span><span class="wordmark-dot">.</span></a>
+
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#links">Links</a>
+          <a href="#activity">Activity</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="widget-board" data-board>
+
+      <!-- 01 / ABOUT -->
+      <section id="about" class="widget hero surface-card" data-widget="about" data-title="About" aria-labelledby="about-title">
+        <div class="hero-media">
+          <img class="avatar" src="assets/avatar-placeholder.svg"
+               alt="Placeholder portrait for Ellian" width="320" height="320">
+          <!-- PLACEHOLDER: edit this in Settings, or replace it in the HTML. -->
+          <p class="status-pill"><span class="status-dot" aria-hidden="true"></span> <span data-profile-status>Placeholder status — edit me</span></p>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 id="about-title" data-profile-name>Ellian</h1>
+          <p class="handle" data-profile-handle>@your-handle</p>
+          <p class="location" data-profile-location></p>
+          <p class="bio" data-profile-bio>[Short bio placeholder — write one or two sentences about who you are and what you like to make.]</p>
+        </div>
+      </section>
+
+      <!-- 02 / PROJECTS -->
+      <section id="projects" class="widget surface-card" data-widget="projects" data-title="Projects" aria-labelledby="projects-title">
+        <div class="section-head">
+          <p class="section-index">01 / Projects</p>
+          <h2 id="projects-title">Things I've made</h2>
+        </div>
+
+        <div class="project-grid" data-projects-grid></div>
+      </section>
+
+      <!-- 03 / LINKS -->
+      <section id="links" class="widget surface-card" data-widget="links" data-title="Find me around" aria-labelledby="links-title">
+        <div class="section-head">
+          <p class="section-index">02 / Links</p>
+          <h2 id="links-title">Find me around</h2>
+        </div>
+
+        <div class="connections-grid" data-connections-grid></div>
+      </section>
+
+      <!-- 04 / CONTACT -->
+      <section id="activity" class="widget surface-card" data-widget="activity" data-title="Discord" aria-labelledby="activity-title">
+        <div class="section-head">
+          <p class="section-index">03 / Discord</p>
+          <h2 id="activity-title">Discord activity</h2>
+        </div>
+
+        <div class="badge-stage">
+          <div class="badge-hanger">
+            <svg class="lanyard" data-lanyard viewBox="0 0 240 110" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="bandGradient" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="hsla(218, 20%, 65%, .7)" />
+                  <stop offset=".5" stop-color="hsla(218, 20%, 96%, .95)" />
+                  <stop offset="1" stop-color="hsla(218, 20%, 65%, .7)" />
+                </linearGradient>
+              </defs>
+              <path data-lanyard-band class="band" d="M120 6 Q 120 56 120 104" />
+              <circle class="joint" data-joint="1" r="3" />
+              <circle class="joint" data-joint="2" r="3" />
+              <circle class="joint" data-joint="3" r="3" />
+              <circle class="anchor" cx="120" cy="6" r="4" />
+            </svg>
+            <div class="activity-card surface-card activity-3d badge-card glow-surface" data-activity data-namecard tabindex="0" aria-label="Discord presence badge — use arrow keys to tilt">
+              <span class="badge-clip" aria-hidden="true"></span>
+              <img class="activity-avatar" data-activity-avatar
+                   src="assets/avatar-placeholder.svg"
+                   alt="Placeholder Discord avatar" width="96" height="96" referrerpolicy="no-referrer">
+              <div class="activity-info">
+                <p class="activity-name" data-activity-name>[Your Discord name]</p>
+                <p class="activity-status">
+                  <span class="status-dot" data-activity-dot aria-hidden="true"></span>
+                  <span data-activity-status>not configured</span>
+                </p>
+                <p class="activity-detail" data-activity-detail hidden></p>
+              </div>
+              <p class="activity-footnote">
+                <span data-activity-footnote>Presence from Lanyard</span>
+                <button class="text-button" type="button" data-activity-refresh>Refresh</button>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    
+      <section id="music" class="widget surface-card" data-widget="music" data-title="Music" aria-label="Music player">
+        <div class="music-layout">
+          <div class="music-preview" data-music-preview hidden></div>
+          <div class="music-player" data-player-bar>
+            <div class="music-now">
+              <img class="music-art" data-music-art src="assets/music-cover.png" alt="" width="72" height="72">
+              <button class="music-play" type="button" data-music-play aria-label="Play or pause">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+              </button>
+            </div>
+            <div class="music-body">
+              <p class="music-state" data-player-state>No song selected</p>
+              <audio autoplay loop preload="none" data-audio src="assets/Cloudrift%20-%20Anyone%20can%20find%20love%20(except%20you)%20(SPOTISAVER).mp3"></audio>
+              <div class="music-controls">
+                <div class="music-buttons">
+                  <button class="ios-btn" type="button" data-prev aria-label="Previous track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14h2.5V5zM19 5.8v12.4L10 12z"/></svg></button>
+                  <button class="ios-btn" type="button" data-next aria-label="Next track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 5v14H18V5zM5 5.8v12.4L14 12z"/></svg></button>
+                  <button class="ios-btn" type="button" data-shuffle hidden aria-label="Shuffle playlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l10 10h3M17 4l3 3-3 3M4 17h3l3-3M17 14l3 3-3 3"/></svg></button>
+                </div>
+                <input class="music-progress" type="range" min="0" max="1000" value="0" data-progress aria-label="Seek through track">
+                <div class="music-times"><span data-current>0:00</span><span data-duration>0:00</span></div>
+                <div class="music-volume">
+                  <button class="ios-btn" type="button" data-mute aria-label="Mute or unmute"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zM16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg></button>
+                  <input type="range" min="0" max="1" step="0.05" value="0.8" data-volume aria-label="Volume">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="songlink" class="widget surface-card" data-widget="songlink" data-title="Music link" aria-label="Music link">
+        <a class="button button-primary song-link" data-music-link href="#" target="_blank" rel="noopener noreferrer" hidden>Open music link ↗</a>
+      </section>
+
+      <section id="clock" class="widget surface-card" data-widget="clock" data-title="Clock" aria-label="Clock">
+        <div class="clock-widget">
+          <div class="spike-clock" aria-hidden="true">
+            <div class="spike-ring spike-seconds" data-clock-seconds></div>
+            <div class="spike-ring spike-minutes" data-clock-minutes></div>
+            <span class="clock-hand-hour" data-clock-hand-hour></span>
+            <span class="clock-hand-minute" data-clock-hand-minute></span>
+            <span class="clock-pin" aria-hidden="true"></span>
+            <span class="spike-hour" data-clock-hour></span>
+            <span class="spike-minute" data-clock-minute></span>
+          </div>
+          <div class="clock-readout">
+            <time data-clock-date></time>
+            <time class="clock-time" data-clock-digital></time>
+            <span>ICT · UTC +07:00</span>
+          </div>
+        </div>
+      </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span data-year>2026</span> <span data-profile-footer-name>Ellian06</span>. <a class="inline-link" href="#" aria-label="Review source code — placeholder link, add a URL">Review source code if needed.</a></p>
+    </footer>
+  </div>
+
+</body>
+</html>

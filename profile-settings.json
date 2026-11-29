@@ -1,0 +1,36 @@
+{
+  "name": "Phạm Tuấn Dũng",
+  "handle": "Ellian",
+  "location": "",
+  "bio": "From naught I came, to naught I strive, yet still I seek",
+  "status": "Chillin'",
+  "initials": "td.nzy",
+  "avatarSrc": "https://cdn.xnhau.cyou/presence/356/202609/1d65f34464f7e16e.jpg",
+  "frontImage": "assets/card-front.png",
+  "wallpaper": "https://i.imgur.com/knPNi6z.jpeg",
+  "settingsApi": "",
+  "discordId": "911594294073257995",
+  "connections": [
+    { "name": "GitHub", "handle": "Ellian", "url": "https://github.com/Mahiru857" },
+    { "name": "Gmail", "handle": "Tuấn Dũng Phạm", "url": "mailto:phamtuandungl1610@gmail.com" },
+    { "name": "Facebook", "handle": "Tuấn Dũng Phạm", "url": "https://facebook.com/mah0612" },
+    { "name": "Discord", "handle": "Ellian?", "url": "https://discord.com/users/911594294073257995" }
+  ],
+  "projects": [
+    {
+      "title": "Dotfiles Manager",
+      "description": "This is an independent project maintained in my repository. It is not a fork or copy of another project.",
+      "url": "https://github.com/Mahiru857/dotfile-manager",
+      "tags": "arch-linux,dotfiles"
+    }
+  ],
+  "audioSrc": "assets/Cloudrift%20-%20Anyone%20can%20find%20love%20(except%20you)%20(SPOTISAVER).mp3",
+  "musicArt": "assets/music-cover.png",
+  "musicLink": "",
+  "musicEmbed": "",
+  "playlist": "",
+  "songLink": "https://open.spotify.com/playlist/6x1oCU34nosvaKKikhgh2S?si=f18d70bdc28b4a88&pt=fdd6ad0e301abcce47b5ae2232c5b2e6",
+  "songTitle": "Anyone can find love (except you)",
+  "songArtist": "",
+  "lyrics": ""
+}
